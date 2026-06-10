@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fixture Mundial 2026</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f0f2f5;
+    scroll-behavior:smooth;
+}
+
+/* ENCABEZADO */
+
+header{
+    background:linear-gradient(90deg,#001f54,#d00000);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    margin:0;
+    font-size:45px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* MENU */
+
+.menu{
+    background:#001f54;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:15px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.menu a:hover{
+    color:yellow;
+    transform:scale(1.1);
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    width:90%;
+    margin:auto;
+    padding:20px;
+}
+
+/* TARJETAS */
+
+.tarjeta{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:30px;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.tarjeta h2{
+    background:#001f54;
+    color:white;
+    padding:10px;
+    border-radius:8px;
+}
+
+/* TABLAS */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:15px;
+}
+
+th, td{
+    border:1px solid #ccc;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#d00000;
+    color:white;
+}
+
+tr:nth-child(even){
+    background:#f7f7f7;
+}
+
+/* INPUT RESULTADOS */
+
+.resultado{
+    width:50px;
+    padding:5px;
+    text-align:center;
+    font-size:16px;
+    border-radius:5px;
+    border:1px solid #999;
+}
+
+/* BOTON */
+
+button{
+    background:#001f54;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#d00000;
+}
+
+/* TEXTO RESULTADO */
+
+.marcador{
+    font-weight:bold;
+    color:#001f54;
+}
+
+/* GALERIA */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+
+.ciudad{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0px 4px 10px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.ciudad:hover{
+    transform:scale(1.03);
+}
+
+.ciudad img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.ciudad h3{
+    text-align:center;
+    padding:15px;
+    background:#001f54;
+    color:white;
+}
+
+/* FOOTER */
+
+footer{
+    background:#001f54;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>⚽ Mundial FIFA 2026</h1>
+
+    <p>
+        Fixture Oficial - Equipos - Países - Estadios - Fechas
+    </p>
+
+</header>
+
+<!-- MENU -->
+
+<nav class="menu">
+
+    <a href="#paises">🌍 Países</a>
+
+    <a href="#fixture">📅 Fixture</a>
+
+    <a href="#estadios">🏟️ Estadios</a>
+
+    <a href="#ciudades">📸 Ciudades</a>
+
+</nav>
+
+<div class="contenedor">
+
+    <!-- PAISES -->
+
+    <div class="tarjeta" id="paises">
+
+        <h2>🌍 Países Mundialistas Clasificados</h2>
+
+        <table>
+
+            <tr>
+                <th>Confederación</th>
+                <th>Selecciones Clasificadas</th>
+            </tr>
+
+            <tr>
+                <td>🌎 CONMEBOL</td>
+                <td>
+                    Argentina, Brasil, Uruguay, Colombia,
+                    Ecuador,Paraguay,Venezuela
+                </td>
+            </tr>
+
+            <tr>
+                <td>🌍 UEFA</td>
+                <td>
+                    España, Francia, Alemania, Inglaterra,
+                    Portugal, Italia, Países Bajos, Bélgica,
+                    Croacia, Serbia, Suiza, Dinamarca,
+                    Suecia, Noruega, Polonia, Ucrania
+                </td>
+            </tr>
+
+            <tr>
+                <td>🌎 CONCACAF</td>
+                <td>
+                    México, Estados Unidos, Canadá,
+                    Costa Rica, Panamá, Jamaica
+                </td>
+            </tr>
+
+            <tr>
+                <td>🌏 AFC</td>
+                <td>
+                    Japón, Corea del Sur, Australia,
+                    Irán, Arabia Saudita, Qatar,
+                    Emiratos Árabes Unidos
+                </td>
+            </tr>
+
+            <tr>
+                <td>🌍 CAF</td>
+                <td>
+                    Marruecos, Senegal, Nigeria,
+                    Egipto, Camerún, Túnez,
+                    Argelia, Ghana
+                </td>
+            </tr>
+
+            <tr>
+                <td>🌐 OFC</td>
+                <td>
+                    Nueva Zelanda
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- FIXTURE -->
+
+    <div class="tarjeta" id="fixture">
+
+        <h2>📅 Fixture de Partidos</h2>
+
+        <table>
+
+            <tr>
+                <th>Partido</th>
+                <th>Fecha</th>
+                <th>Hora</th>
+                <th>Estadio</th>
+                <th>Ciudad</th>
+                <th>Resultado</th>
+            </tr>
+
+            <tr>
+                <td>Argentina vs Jordania</td>
+                <td>16 Junio 2026</td>
+                <td>22:00</td>
+                <td>Estadio Azteca</td>
+                <td>Ciudad de México</td>
+                <td>
+                    <input type="number" class="resultado" id="a1">
+                    -
+                    <input type="number" class="resultado" id="a2">
+
+                    <button onclick="guardarResultado('a1','a2','r1')">
+                        Guardar
+                    </button>
+
+                    <p class="marcador" id="r1"></p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Japón vs Paises bajos</td>
+                <td>14 Junio 2026</td>
+                <td>17:00</td>
+                <td>SoFi Stadium</td>
+                <td>Los Ángeles</td>
+                <td>
+                    <input type="number" class="resultado" id="b1">
+                    -
+                    <input type="number" class="resultado" id="b2">
+
+                    <button onclick="guardarResultado('b1','b2','r2')">
+                        Guardar
+                    </button>
+
+                    <p class="marcador" id="r2"></p>
+                </td>
+            </tr>
+
+            <tr>
+                <td>Brasil vs Marruecos</td>
+                <td>13 Junio 2026</td>
+                <td>19:00</td>
+                <td>MetLife Stadium</td>
+                <td>Nueva York</td>
+                <td>
+                    <input type="number" class="resultado" id="c1">
+                    -
+                    <input type="number" class="resultado" id="c2">
+
+                    <button onclick="guardarResultado('c1','c2','r3')">
+                        Guardar
+                    </button>
+
+                    <p class="marcador" id="r3"></p>
+                </td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- ESTADIOS -->
+
+    <div class="tarjeta" id="estadios">
+
+        <h2>🏟️ Estadios Oficiales</h2>
+
+        <table>
+
+            <tr>
+                <th>Estadio</th>
+                <th>Ciudad</th>
+                <th>País</th>
+            </tr>
+
+            <tr>
+                <td>Estadio Azteca</td>
+                <td>Ciudad de México</td>
+                <td>México</td>
+            </tr>
+
+            <tr>
+                <td>SoFi Stadium</td>
+                <td>Los Ángeles</td>
+                <td>Estados Unidos</td>
+            </tr>
+
+            <tr>
+                <td>MetLife Stadium</td>
+                <td>Nueva York</td>
+                <td>Estados Unidos</td>
+            </tr>
+
+            <tr>
+                <td>BMO Field</td>
+                <td>Toronto</td>
+                <td>Canadá</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+    <!-- CIUDADES -->
+
+    <div class="tarjeta" id="ciudades">
+
+        <h2>📸 Ciudades Sede</h2>
+
+        <div class="galeria">
+
+            <div class="ciudad">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/Mexico_City_Reforma_Street.jpg">
+
+                <h3>Ciudad de México</h3>
+
+            </div>
+
+            <div class="ciudad">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Los_Angeles%2C_Winter_2016.jpg">
+
+                <h3>Los Ángeles</h3>
+
+            </div>
+
+            <div class="ciudad">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/47/New_york_times_square-terabass.jpg">
+
+                <h3>Nueva York</h3>
+
+            </div>
+
+            <div class="ciudad">
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Toronto_Skyline.jpg">
+
+                <h3>Toronto</h3>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+
+    ⚽ FIFA World Cup 2026
+
+</footer>
+
+<script>
+
+function guardarResultado(local, visitante, resultado){
+
+    let golesLocal = document.getElementById(local).value;
+    let golesVisitante = document.getElementById(visitante).value;
+
+    document.getElementById(resultado).innerHTML =
+        "Resultado guardado: " +
+        golesLocal + " - " + golesVisitante;
+
+}
+
+</script>
+
+</body>
+</html>
